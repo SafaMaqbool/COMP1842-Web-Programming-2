@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Selectors</title>
+    <style>
+        /* 1. Universal: selects all elements */
+        * {
+            color: green;
+        }
+
+        /* 2. Element: all <a> elements */
+        a {
+            color: red;
+        }
+
+        /* Grouping: h1, h2 and p share one rule */
+        h1, h2, p {
+            text-align: right;
+            color: blue;
+        }
+
+        /* 3. Class */
+        .red {
+            color: #f33;
+        }
+        .yellow-bg {
+            background: #ffa;
+        }
+
+        /* 4. ID */
+        #identified {
+            background-color: skyblue;
+        }
+
+        /* 5. Attribute */
+        input[type=text] {
+            width: 150px;
+            display: block;
+            margin-bottom: 10px;
+            background-color: yellow;
+        }
+        input[type=button] {
+            width: 120px;
+            margin-left: 35px;
+            display: block;
+        }
+
+        /* 6. nth-child: every other list item, starting with the first */
+        li:nth-child(odd) {
+            background-color: #ddd;
+        }
+
+        /* 7. :not - every <a> that does NOT have the class "name" */
+        a:not(.name) {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Basic selectors</h1>
+
+    <h2>Class</h2>
+    <p class="red">This paragraph has red text.</p>
+    <p class="red yellow-bg">This paragraph has red text and a yellow background.</p>
+
+    <h2>ID</h2>
+    <div id="identified">This div has a special ID on it!</div>
+    <div>This is just a regular div.</div>
+
+    <h2>Attribute</h2>
+    <form>
+        Firstname: <input type="text" value="Peter">
+        Lastname: <input type="text" value="Griffin">
+        <input type="button" value="Example Button">
+    </form>
+
+    <h2>nth-child</h2>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+        <li>Item 4</li>
+        <li>Item 5</li>
+        <li>Item 6</li>
+    </ul>
+
+    <h2>Links</h2>
+    <a href="#" class="name">Link with class name</a> |
+    <a href="#">Normal link</a> |
+    <a href="#">Another link</a>
+</body>
+</html>

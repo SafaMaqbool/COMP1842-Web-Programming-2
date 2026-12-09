@@ -1,0 +1,41 @@
+$primary-color: rgb(37, 12, 226);
+$primary-bg: rgb(222, 225, 222);
+
+body {
+  color: $primary-color;
+  background: $primary-bg;
+}
+@mixin card($width, $height, $bg, $border, $margins) {
+  width: $width;
+  height: $height;
+  background: $bg;
+  border: $border;
+  margin: $margins;
+}
+
+.card-1 {
+  @include card(300px, 200px, yellow, red 2px solid, 20px);
+}
+.card-2 {
+  @include card(400px, 300px, lightblue, black 3px dotted, 20px);
+}
+
+
+.button-basic  {
+  border: none;
+  padding: 15px 30px;
+  text-align: center;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.button-report  {
+  @extend .button-basic;
+  background-color: red;
+}
+
+.button-submit  {
+  @extend .button-basic;
+  background-color: green;
+  color: white;
+}

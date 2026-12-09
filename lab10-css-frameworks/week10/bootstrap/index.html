@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap test</title>
+    <!-- 1. Bootstrap CSS from the CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- 2. Our own CSS AFTER Bootstrap, so our rules win -->
+    <link rel="stylesheet" href="matt.css">
+</head>
+<body>
+    <!-- A responsive navbar: collapses into a menu button on small screens -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">My Site</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+        <h1 class="matt-heading">Get started with Bootstrap</h1>
+        <p class="fs-5 col-md-8">Quickly and easily style a page with Bootstrap's ready-made classes.</p>
+
+        <!-- Buttons -->
+        <button type="button" class="btn btn-primary">Primary</button>
+        <button type="button" class="btn btn-success">Success</button>
+        <button type="button" class="btn btn-outline-danger">Danger</button>
+        <a href="#" class="btn btn-warning">A link that looks like a button</a>
+
+        <!-- The grid: 12 columns. 3 columns of 4 on medium screens and up, stacked on phones -->
+        <div class="row mt-4">
+            <div class="col-md-4">
+                <div class="card mb-3"><div class="card-body">
+                    <h5 class="card-title">Card one</h5>
+                    <p class="card-text">Resize the browser: the cards stack on a small screen.</p>
+                </div></div>
+            </div>
+            <div class="col-md-4">
+                <div class="card mb-3"><div class="card-body">
+                    <h5 class="card-title">Card two</h5>
+                    <p class="card-text">Bootstrap 5 is responsive by default.</p>
+                </div></div>
+            </div>
+            <div class="col-md-4">
+                <div class="card mb-3"><div class="card-body">
+                    <h5 class="card-title">Card three</h5>
+                    <p class="card-text">No custom CSS was written for these.</p>
+                </div></div>
+            </div>
+        </div>
+
+        <!-- A form -->
+        <form class="col-md-6">
+            <div class="mb-3">
+                <label for="email" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="email">
+            </div>
+            <div class="mb-3">
+                <label for="pw" class="form-label">Password</label>
+                <input type="password" class="form-control" id="pw">
+            </div>
+            <button type="submit" class="btn btn-primary">Log in</button>
+        </form>
+    </main>
+
+    <!-- Bootstrap JavaScript (needed for the navbar menu button) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Local Storage</title>
+</head>
+<body>
+<p id="res"></p>
+<script>
+    // Stores the item data
+localStorage.setItem("name", "John");
+// Retrieves the data
+document.getElementById("res").innerHTML = localStorage.getItem("name");
+</script>
+</body>
+</html>

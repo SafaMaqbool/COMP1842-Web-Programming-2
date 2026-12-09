@@ -1,0 +1,4 @@
+<h2>AJAX</h2>
+<p>AJAX is not a programming language.</p>
+<p>AJAX is a technique for accessing web servers from a web page.</p>
+<p>This text was loaded from ajax_info.txt WITHOUT reloading the page.</p>

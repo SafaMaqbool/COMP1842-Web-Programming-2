@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>The Fetch API</h2>
+<button onclick="getText()">Load with fetch</button>
+<div id="demo"></div>
+
+<script>
+async function getText() {
+  // fetch() sends the request; await waits for the response without freezing the page
+  let response = await fetch("ajax_info.txt");
+  let text = await response.text();
+  console.log(text); // see it in DevTools > Console
+  document.getElementById("demo").innerHTML = text;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>People (from people.json)</h2>
+<button onclick="loadPeople()">Load people</button>
+<ul id="list"></ul>
+
+<script>
+async function loadPeople() {
+  let response = await fetch("people.json");
+  let people = await response.json();   // turns the JSON text into a JavaScript array
+
+  let html = "";
+  for (let person of people) {
+    html += "<li>" + person.name + " (" + person.age + ") lives in " + person.city + "</li>";
+  }
+  document.getElementById("list").innerHTML = html;
+}
+</script>
+</body>
+</html>

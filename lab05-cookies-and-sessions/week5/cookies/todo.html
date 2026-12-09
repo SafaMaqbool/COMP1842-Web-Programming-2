@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To-do App</title>
+</head>
+<body>
+    <h2>To-do App</h2>
+    <input type="text" id="item" placeholder="Enter item...">
+    <br><br>
+    <button onclick="addItem()">Add Item</button>
+    <button onclick="clearAll()">Clear all</button>
+    <ul id="list"></ul>
+
+<script>
+    // Read the saved list. localStorage only stores strings,
+    // so the array is saved as JSON text.
+    let items = JSON.parse(localStorage.getItem("todo")) || [];
+
+    function showItems() {
+        let html = "";
+        for (let i = 0; i < items.length; i++) {
+            html += "<li>" + items[i] + "</li>";
+        }
+        document.getElementById("list").innerHTML = html;
+    }
+
+    function addItem() {
+        let text = document.getElementById("item").value;
+        if (text === "") return;
+        items.push(text);
+        localStorage.setItem("todo", JSON.stringify(items));
+        document.getElementById("item").value = "";
+        showItems();
+    }
+
+    function clearAll() {
+        items = [];
+        localStorage.removeItem("todo");
+        showItems();
+    }
+
+    showItems();
+</script>
+</body>
+</html>

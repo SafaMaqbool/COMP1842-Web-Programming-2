@@ -1,0 +1,25 @@
+/* A small CSS reset: remove the browser's default spacing and styles */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    line-height: 1.5;
+}
+h1, h2, h3, p {
+    font-size: inherit;
+    font-weight: inherit;
+}
+ul {
+    list-style: none;
+}
+img {
+    display: block;
+    max-width: 100%;
+}
+input, button {
+    font: inherit;
+}

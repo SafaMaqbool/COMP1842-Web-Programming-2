@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+<script>
+$(document).ready(function(){
+  $("button").click(function(){
+    // the same request as ajax1.html, in one line of jQuery
+    $("#demo").load("ajax_info.txt");
+  });
+});
+</script>
+</head>
+<body>
+<div id="demo"><h2>jQuery AJAX</h2></div>
+<button>Change Content</button>
+</body>
+</html>

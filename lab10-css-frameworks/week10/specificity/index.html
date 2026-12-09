@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Specificity</title>
+    <style>
+        /* All four rules style the SAME paragraph. Which colour wins? */
+        #special { color: green; }   /* ID: 100 points */
+        .note    { color: blue; }    /* class: 10 points */
+        p        { color: red; }     /* element: 1 point */
+        p.note   { color: orange; }  /* element + class: 11 points */
+    </style>
+</head>
+<body>
+    <p class="note" id="special">Which colour am I?</p>
+    <p class="note">And me?</p>
+    <p>And me?</p>
+    <p class="note" style="color: purple;">I have an inline style (1000 points)</p>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Customer login</title>
+</head>
+<body>
+    <h2>Customer login</h2>
+
+    <h3>1. Unsafe version</h3>
+    <form action="unsafe.php" method="post">
+        Username: <input type="text" name="username">
+        Password: <input type="text" name="password">
+        <input type="submit" value="Log in">
+    </form>
+
+    <h3>2. Safe version (prepared statement)</h3>
+    <form action="safe.php" method="post">
+        Username: <input type="text" name="username">
+        Password: <input type="text" name="password">
+        <input type="submit" value="Log in">
+    </form>
+</body>
+</html>
